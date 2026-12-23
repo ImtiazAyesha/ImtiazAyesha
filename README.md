@@ -1,69 +1,60 @@
-# **Hi, I'm Ayesha Imtiaz 👋**  
-### **🚀 AI Driven Frontend Developer | Next.js & React Specialist | AI & Real-Time Web Enthusiast | Continous Learner|**  
+# Hi, I'm Ayesha Imtiaz 👋
 
-💻 Passionate about **building high-performance web applications** with modern frontend technologies.  
-🤖 Exploring **AI integrations in frontend development** and real-time user experiences.  
-🌍 Open to **global opportunities**, eager to collaborate on **innovative projects**.  
+### Frontend Engineer | React, Next.js, TypeScript
 
----
+I'm a frontend engineer with 2+ years of experience in React, Next.js and TypeScript. I build AI products, dashboards and websites, and have growing backend experience in Python and FastAPI.
 
-## 🚀 **About Me**  
-- 🎯 **Senior Frontend Developer** at an AI-based company, working on **real-time, AI-driven applications**.  
-- ⚡ **Expertise:** Next.js, React.js, Tailwind CSS, JavaScript (ES6+).  
-- 🔥 Experienced in real-time data processing and API development using FastAPI.
-- 🤖 Passionate about **AI-powered frontend applications** using OpenAI API.  
-- 🌱 Currently learning **Three.js for 3D UI components & advanced AI integrations**.  
-- 💡 Looking to collaborate on **cutting-edge web apps, AI-driven interfaces, and real-time dashboards**.  
+- 💼 AI-Engineered Frontend Developer at **Evren AI**
+- 📍 Lahore, Pakistan (open to remote)
+- 🎓 BS Software Engineering, Virtual University of Pakistan (expected 2027)
 
 ---
 
-## 🔧 **Tech Stack & Tools**  
-**Frontend:**  
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)  
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)  
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)    
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)  
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)  
+## Tech stack
 
-**Backend & APIs:**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)  
+**Frontend**
 
-**AI & Real-Time Tech:**  
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)  
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)  
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
 
-**Tools & Deployment:**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)  
+**Backend**
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-## 🏆 **Featured Projects**  
+**Tools**
 
-### **🔹 Ecommerce Store**  
-**🔗 Live Demo:** [Ecommerce Store](https://ayesha-ecommerce-store.netlify.app/) | **📂 Code:** [GitHub Repository](https://github.com/ImtiazAyesha/Ecommerce_store)  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-A **modern and fully responsive Ecommerce Store** built with **React.js**, offering a seamless shopping experience with:  
-✅ **Dynamic product listing** fetched from a REST API.  
-✅ **Interactive product detail pages** with user-friendly UI/UX.  
-✅ **Shopping cart functionality** with real-time updates.  
-✅ **Optimized performance & SEO-friendly architecture.**  
-
-This project showcases expertise in **React.js, Tailwind CSS, API integration, and responsive design**. 🚀  
+**AI:** prompt engineering, Claude, Cursor, Antigravity
 
 ---
 
-## 📫 **Let's Connect**  
-🌍 Open to **collaborations, freelancing, and global job opportunities**.  
+## What I've worked on
 
-🔗 **Portfolio:** https://ayesha-imtiaz-portfolio-website.netlify.app/ <br>  
-🔗 **LinkedIn:** https://www.linkedin.com/in/ayesha-imtiaz-80b0b729b <br>  
-🔗 **GitHub:** https://github.com/ImtiazAyesha <br>  
-📩 **Email:** ayeshaimtiaz5112003@gmail.com  
- 
+Most of this work is in private company repositories.
 
+| Project | What it is | My part |
+|---|---|---|
+| **Common Ground** | AI SaaS platform that helps managers and employees prepare for workplace discussions and performance reviews | Created the design system and public website, build features across the web app and contribute to the FastAPI backend |
+| **Enterprise project management platform** | Manages projects, resources and timesheets | Built the interface for its AI voice assistant and worked on the Gantt chart and workload heatmap, in a large team |
+| **Healthcare financial dashboard** | Shows CEO, CFO and operations teams their revenue, admissions and occupancy, with an AI chat and voice assistant | Main frontend developer |
+| **SocialBridge** | AI language learning app with voice practice and lessons | Built the ten learning games and the scoring and progress screens, in a team |
+| **Bodi Kemistri** | Posture assessment app that analyses face and body photos with computer vision | Built much of the guided camera experience for mobile and desktop, in a team |
+| **Websites and landing pages** | Evren AI, AI Advocate, iSeedoc, Serafina and AIBIMZ | Built the pages with Next.js |
 
+---
 
+## Let's connect
+
+- **LinkedIn:** [ayesha-imtiaz-80b0b729b](https://www.linkedin.com/in/ayesha-imtiaz-80b0b729b)
+- **Email:** [ayeshaimtiaz5112003@gmail.com](mailto:ayeshaimtiaz5112003@gmail.com)
