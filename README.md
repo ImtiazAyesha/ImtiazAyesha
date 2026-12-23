@@ -41,8 +41,6 @@ I'm a frontend engineer with 2+ years of experience in React, Next.js and TypeSc
 
 ## What I've worked on
 
-Most of this work is in private company repositories.
-
 | Project | What it is | My part |
 |---|---|---|
 | **Common Ground** | AI SaaS platform that helps managers and employees prepare for workplace discussions and performance reviews | Created the design system and public website, build features across the web app and contribute to the FastAPI backend |
