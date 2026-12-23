@@ -1,12 +1,12 @@
-# Hi, I'm Ayesha Imtiaz 👋
+# Hi, I'm Ayesha Imtiaz
 
 ### Frontend Engineer | React, Next.js, TypeScript
 
 I'm a frontend engineer with 2+ years of experience in React, Next.js and TypeScript. I build AI products, dashboards and websites, and have growing backend experience in Python and FastAPI.
 
-- 💼 AI-Engineered Frontend Developer at **Evren AI**
-- 📍 Lahore, Pakistan (open to remote)
-- 🎓 BS Software Engineering, Virtual University of Pakistan (expected 2027)
+- AI-Engineered Frontend Developer at **Evren AI**
+- Lahore, Pakistan (open to remote)
+- BS Software Engineering, Virtual University of Pakistan (expected 2027)
 
 ---
 
